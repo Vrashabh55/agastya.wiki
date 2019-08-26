@@ -1,4 +1,4 @@
-# Welcome to the agastya wiki
+* # Welcome to the agastya wiki
 ## Teamates list
 |mate1|mate2|mate3|mate4|
 |-----|-----|-----|-----|
@@ -7,4 +7,4 @@
 
 
 ![vrashabh](https://github.com/Vrashabh55/agastya/blob/master/DSC_0099.JPG?raw=true)
-vrashabh
+                                     
