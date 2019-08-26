@@ -6,5 +6,5 @@
 
 
 
-![vrashabh](https://github.com/Vrashabh55/agastya/blob/master/DSC_0099.JPG?raw=true)
-                                     
+![VRASHABH](https://github.com/Vrashabh55/agastya/blob/master/DSC_0099.JPG?raw=true)
+                                                                                         VRASHABH                         
