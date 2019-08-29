@@ -2,10 +2,10 @@
 ## PROJECT-Chocolate wrapping machine
 **Team members**
 
-|mate1|mate2|mate3|mate4|mate5|
-|-----|-----|-----|-----|-----|
-|VRASHABH|SUSHANT|UJWAL|SIDDHANT|SRISH|
-
-
-
-
+|NAME|ROLL NO|USN NO|
+|-----|-----|-----|
+|VRASHABH|129|01FE19BCV029|
+|SRISH|     
+|UJWAL|
+|SUSHANT|
+|SIDDHANT|
