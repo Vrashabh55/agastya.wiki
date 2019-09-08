@@ -179,22 +179,22 @@ Fig10-foil wrapped chocolate
 
 |SL NO|COMPONENTS OR PARTS|MECHANISM|LINKS|
 |-----|-----|-----|-----|
-|1|CONVEYAR BELTS|TO CARRY MATERIALS||
-|2|pullyes|To move the belts||
-|3|RODS|for building body of machine||
-|4|metallic plates|for building body of machine||
-|5|fin sealing units|lamination purpose||
-|6|heat sealing|for sealing packets||
-|7|stepper motor|for control the rotation||
-|8|dc motor|to control the rotation||
-|9|LED lamps|for indication||
-|10|wires|connection purpose||
-|11|switches|for completing circuit||
-|12|cutting tools|for stripping||
-|13|plastic and aluminium foils|packing purpose||
-|14|torque limiters|acts as shock absorber||
-|15|PNEUMATIC CLUTCHES|Safety couplings for pneumatic shift||
-|16|ELASTIC AND RIGID COUPLINGS|foe transfer of power||
-|17|SPACER COUPLINGS|||
-|18|STOP RINGS|||
+|1|CONVEYAR BELTS|TO CARRY MATERIALS|[https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg](link)|
+|2|pullyes|To move the belts|[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRrqhTdeBKDGkszhr41M0uH201CeXgvwutMgZwZIHdx6eqDSvdu](link)|
+|3|RODS|for building body of machine|[https://4.imimg.com/data4/GW/JN/MY-18914556/tmt-steel-rod-500x500.jpg](link)|
+|4|metallic plates|for building body of machine|[https://images-na.ssl-images-amazon.com/images/I/71QxETZG8EL._SL1500_.jpg](LINK)|
+|5|fin sealing units|lamination purpose|https://vikingmasek.com/application/files/6314/9971/2683/M250_Film_Brake_and_VFD_Unwind-429697-edited.jpg?t=1499374227310&width=320&name=M250_Film_Brake_and_VFD_Unwind-429697-edited.jpg|
+|6|heat sealing|for sealing packets|https://vikingmasek.com/application/files/6314/9971/2683/M250_Film_Brake_and_VFD_Unwind-429697-edited.jpg?t=1499374227310&width=320&name=M250_Film_Brake_and_VFD_Unwind-429697-edited.jpg|
+|7|stepper motor|for control the rotation|https://images-na.ssl-images-amazon.com/images/I/61nrRD%2BPedL._SX425_.jpg|
+|8|dc motor|to control the rotation|https://robu.in/wp-content/uploads/2015/10/robu-1.jpg|
+|9|LED lamps|for indication|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStXztcI1K1asCqOyLyaXiHB0VLolTXqPMD0eT3NGbBiVMc-vv6|
+|10|wires|connection purpose|https://www.vguard.in/thoughtful/img/wire-protect.png|
+|11|switches|for completing circuit|https://cdn.shopify.com/s/files/1/0549/2681/products/mechanical-keyboard-switches-mx-switches-1.jpg?v=1525907493|
+|12|cutting tools|for stripping|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ4E8eDsugkAed4aPsVZlFbmXo9oAsZzqCGTGI11vTEctYUflp|
+|13|plastic and aluminium foils|packing purpose|https://4.imimg.com/data4/MB/QS/MY-9284072/aluminum-foil-500x500.jpg|
+|14|torque limiters|acts as shock absorber|http://www.comintec.com/en/project/torque-limiters/|
+|15|PNEUMATIC CLUTCHES|Safety couplings for pneumatic shift|http://www.comintec.com/en/project/pneumatic-clutches-ap/|
+|16|ELASTIC AND RIGID COUPLINGS|foe transfer of power|http://www.comintec.com/en/project/elastic-couplings-rigid-couplings-backlash-free/|
+|17|SPACER COUPLINGS||http://www.comintec.com/en/project/couplings-with-spacer-dbse/|
+|18|STOP RINGS||http://www.comintec.com/en/project/stop-rings-washers/|
 |19|VARIABLE SPEED PULLEYS AND MOTOR SLIDE BASES|||
