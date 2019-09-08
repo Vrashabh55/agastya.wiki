@@ -197,4 +197,28 @@ Fig10-foil wrapped chocolate
 |16|ELASTIC AND RIGID COUPLINGS|foe transfer of power|http://www.comintec.com/en/project/elastic-couplings-rigid-couplings-backlash-free/|
 |17|SPACER COUPLINGS||http://www.comintec.com/en/project/couplings-with-spacer-dbse/|
 |18|STOP RINGS||http://www.comintec.com/en/project/stop-rings-washers/|
-|19|VARIABLE SPEED PULLEYS AND MOTOR SLIDE BASES|||
+|19|VARIABLE SPEED PULLEYS AND MOTOR SLIDE BASES||http://www.comintec.com/en/project/variable-speed-pulleys-and-motor-slide-bases/|
+
+## STAGES INVOLVED IN CHOCOLATE WRAPPING MACHINE
+**Preparing the main ingridients**
+
+ The main ingredients are the chocolate and the wrappers.In a complete production line, you will find different types of machines performing different functions. the chocolate wrapping machine receives complete chocolate from the production line.At the same time, you will load the chocolate wrappers onto the wrappers hopper.Ensure that the machine is in proper working condition before switching it on.
+
+ **Wrapping the Chocolates**
+
+There are different types of wrappers that you can use in the wrapping process.The wrapping process also varies and follows different wrapping stages.In this case, we are going to look at the single stage primary wrapping of chocolates.As soon as the chocolate reaches the wrapping stage, the machine automatically wraps it into a wrapper.The wrapper may be in the form of a foil, polythene, or a fold piece of paper.
+
+**Cutting the Chocolates Wrappers**
+
+After wrapping the chocolate, it moves it to the next stage where the machine will cut the wrappers to size.After that it moves the wrapped chocolates on to the sealing stage.The wrapping process may be in the form of
+
+**Sealing the Chocolate Wrappers**
+At this point, the machine will automatically seal the loose ends of the chocolate wrappers.The sealing may be in form of laser heating, or the use of glue.
+
+** Printing the Chocolate Wrappers**
+
+The wrapping process comes to an end with the decoration of the wrappers.The printers make different impressions and designs on the wrappers.It also includes the manufacturing and expiry dates on the wrappers.
+
+**Packaging the Chocolate**
+
+As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.You should also confirm the prints on the wrappers making sure they meet your requirements.After that, the machine can automatically package them into different cartons.
