@@ -132,5 +132,20 @@ If it is necessary, we can put some boosters into the vacuum package, such as ph
 
 ![image](http://img.jeawincdn.com/resource/upfiles/68/images/news/the-working-principle-of-food-vacuum-sealer-machine-1.jpg)
 
-Fig9-
+Fig-
 
+## DIFFERENT WAYS OF CHOCOLATE WRAPPING
+* BANDING
+This involves wrapping a band of wrapping materials around the chocolate.Also, the sealing process can either be in the form of heat or glue.The banding paper or film has to be relatively thick or stiff such as high density polythene.
+
+* SLEEVE WRAPPING
+This involves the use of one or two reels of film to form or enrobe a web around the chocolate.You may use a loose piece of film and then shrink it tight by applying heat.The wrapping material in use can be low density polypropylene material with a thickness of about 30 to 120 microns.
+
+* FOLD WRAPPING
+In this case, the machine wraps an aluminum or paper around the chocolate without a heat seal.It is a wrapping method you can employ when you think there is a danger of heat destroying the chocolate.
+
+* TWIST WRAPPING
+It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.
+
+* FOIL AND BAND WRAPPING
+It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.
