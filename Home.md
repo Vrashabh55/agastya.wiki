@@ -222,3 +222,9 @@ The wrapping process comes to an end with the decoration of the wrappers.The pri
 **Packaging the Chocolate**
 
 As soon as the wrapping is complete, it is important to inspect the integrity of the wrapper.The wrappers should have complete seals that are easy to open.You should also confirm the prints on the wrappers making sure they meet your requirements.After that, the machine can automatically package them into different cartons.
+
+## COST FOR FINAL EXISTING MACHINE
+Automated machine is electrical,mechanical and software related components all combined and assembled in one to perform the major function of packing. To design these type of models it requires more experienced people who are expert in designinG. Building of such  machine requires perfect quality of matierails which can even perform function in stress condition also. 
+Therefore the cost of these machine may vary from 2 lacks to 3 lacks.
+These cost estimation is written on the basis of some of the online machine selling websites mentioned below. 
+[https://www.alibaba.com/showroom/chocolate+packaging+machine.html?fsb=y&IndexArea=product_en&CatId=&SearchText=chocolate+packaging+machine&isGalleryList=G ](LINK)
