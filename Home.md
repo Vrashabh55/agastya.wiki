@@ -23,11 +23,11 @@ The aim of our project is to build a machine which efficiently wraps chocolates 
 Fully automated machine completely reduces human efforts and is highly efficient then man which will not make mistakes while packing. If the mistakes are committed the it will correct them in no time. Automated machine can pack 300 to 400 packs per minute which is lot lesser time consumable then human. It is also aimed to pack in hyiginic manner
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20PACKING.jpg)
 
-Fig-chocolate wrapping machie
+Fig1-chocolate wrapping machine[]
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/CHOCOLATE%20WRAPPING.jpg)
 
-Fig-chocolate wrapping machine
+Fig2-chocolate wrapping machine[]
 
 [Working of fully automated chocolate wrapping machine](https://www.youtube.com/watch?v=j9anJWGYUE
 
@@ -37,11 +37,11 @@ The manufactured chocolates are poured in this machine. The machine weighs mass 
 
 [](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/heat%20sealing.jpg)
 
-Fig-heat sealing machine
+Fig3-heat sealing machine
 
 ![](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/sealing%20process.jpg)
 
-fig-heat sealing process
+Fig4-heat sealing process
 
 Building of this model as prototype requires small level of investment and it also costs less amount about 1000 to 1500 as the building materials are not money consuming. And it is small machine which does not consume more space.
 
@@ -58,10 +58,17 @@ Use of different types of packaging materials is either trimmed or sealed below 
 ,hot air, a hot bar or wire. Fin seals are also common. The sides of the package are sealed by sealing 
 jaws. Sealing jaws are used to heat both front and back ends of the package. The jaws rotate,one on the 
 top and one on bottom,so that when they meet.the end Is sealed and cut.
+
 ![image](http://sc02.alicdn.com/kf/HTB1DvqWafLsK1Rjy0Fbq6xSEXXaW/200461327/HTB1DvqWafLsK1Rjy0Fbq6xSEXXaW.jpg)
-### fig .1
+
+Fig5-
+
+
+
+
  ![img](https://image.made-in-china.com/2f0j00RsjTDoQzVWrP/Food-Packing-Machine-for-Chocolate-Bar-with-Double-Film-Shaft.jpg)
-### fig. 2
+
+Fig-6
 
 ## advantages
 * excellent wrapping quality.
@@ -92,7 +99,7 @@ here are the various types of food packing machine
 * bunding food packaging equipment. bagging machine. closing machines. capping machines. accumulation machinery.
 ## ![image1](https://github.com/siddhanth14/siddhanth/blob/master/eephotos.jpg)
 
-fig-automatic chocolate wrapping machine
+Fig7-automatic chocolate wrapping machine
 
 
 
@@ -106,7 +113,7 @@ Vacuum packaging products, using plastic bags, canisters, bottles, or mason jars
 For delicate food items which might be crushed by the vacuum packing process (such as potato chips), an alternative is to replace the interior gas with nitrogen. This has the same effect of inhibiting deterioration due to the removal of oxygen
 ![image](https://ae01.alicdn.com/kf/HTB1JrA5NFXXXXXmXpXXq6xXFXXXO/Automatic-Electric-Vacuum-Packing-Machine-Food-Vacuum-Sealer-Bags-Machine-Portable-Household-Vacuum-Packing-Machine-For.jpg)
 
-**vaccum packing fig[01]**
+Fig8-vaccum packing
 
 
 
@@ -124,4 +131,6 @@ After vacuuming, the whole packaging would be immersed in steam heating water ba
 If it is necessary, we can put some boosters into the vacuum package, such as phase-changed material, ethylene adsorbent, carbon dioxide remover, humidity regulator, etc, to improve on storing quality of vacuuming sealer. Generally, it is not allowed to add antiseptic substance while vacuuming food to extend food expiration date, antiseptic substance needs to be dissolved, thus, we only can put it while it is needed such as for beverage or bread and so on.
 
 ![image](http://img.jeawincdn.com/resource/upfiles/68/images/news/the-working-principle-of-food-vacuum-sealer-machine-1.jpg)
+
+Fig9-
 
