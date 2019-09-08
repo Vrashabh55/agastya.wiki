@@ -132,20 +132,45 @@ If it is necessary, we can put some boosters into the vacuum package, such as ph
 
 ![image](http://img.jeawincdn.com/resource/upfiles/68/images/news/the-working-principle-of-food-vacuum-sealer-machine-1.jpg)
 
-Fig-
+Fig9-
 
 ## DIFFERENT WAYS OF CHOCOLATE WRAPPING
-* BANDING
+**BANDING**
+
 This involves wrapping a band of wrapping materials around the chocolate.Also, the sealing process can either be in the form of heat or glue.The banding paper or film has to be relatively thick or stiff such as high density polythene.
 
-* SLEEVE WRAPPING
+![banding](https://camo.githubusercontent.com/b3d0b03996877a26a1ce8ce506421a95dd3f490b/68747470733a2f2f692e7974696d672e636f6d2f76692f596c6e39304d64554334412f6d617872657364656661756c742e6a7067)
+
+Fig-banded chocolate
+
+**SLEEVE WRAPPING**
+
 This involves the use of one or two reels of film to form or enrobe a web around the chocolate.You may use a loose piece of film and then shrink it tight by applying heat.The wrapping material in use can be low density polypropylene material with a thickness of about 30 to 120 microns.
 
-* FOLD WRAPPING
+![sleeve](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/ALUMINIUM%20PACKING.jpg)
+
+fig-sleev packed chocolate
+
+**FOLD WRAPPING**
+
 In this case, the machine wraps an aluminum or paper around the chocolate without a heat seal.It is a wrapping method you can employ when you think there is a danger of heat destroying the chocolate.
 
-* TWIST WRAPPING
+![fold](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/PAPER%20FOLD.jpg)
+
+Fig-fold wrapped chocolate
+
+**TWIST WRAPPING**
+
 It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.
 
-* FOIL AND BAND WRAPPING
+![twist](https://github.com/a-division-2019-20-odd/Repo-11/blob/master/TWIST%20WRAPPING.jpg)
+
+Fig-twist wrapped chocolate
+
+**FOIL AND BAND WRAPPING**
+
 It involves twisting the ends of the chocolate wrapper to seal it.You will use stiff film and cellophane that can produce a crackling sound whenever you unwrap the chocolate.
+
+![foil](https://i.pinimg.com/736x/fc/25/c1/fc25c118934da2f0fc4be3a12edd8055.jpg)
+                 
+Fig10-foil wrapped chocolate
