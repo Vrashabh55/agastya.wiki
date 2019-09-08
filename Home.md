@@ -174,3 +174,27 @@ It involves twisting the ends of the chocolate wrapper to seal it.You will use s
 ![foil](https://i.pinimg.com/736x/fc/25/c1/fc25c118934da2f0fc4be3a12edd8055.jpg)
                  
 Fig10-foil wrapped chocolate
+
+## GENERAL COMPONENTS USED IN BUILDING CHOCOLATE WRAPPING MACHINE
+
+|SL NO|COMPONENTS OR PARTS|MECHANISM|LINKS|
+|-----|-----|-----|-----|
+|1|CONVEYAR BELTS|TO CARRY MATERIALS||
+|2|pullyes|To move the belts||
+|3|RODS|for building body of machine||
+|4|metallic plates|for building body of machine||
+|5|fin sealing units|lamination purpose||
+|6|heat sealing|for sealing packets||
+|7|stepper motor|for control the rotation||
+|8|dc motor|to control the rotation||
+|9|LED lamps|for indication||
+|10|wires|connection purpose||
+|11|switches|for completing circuit||
+|12|cutting tools|for stripping||
+|13|plastic and aluminium foils|packing purpose||
+|14|torque limiters|acts as shock absorber||
+|15|PNEUMATIC CLUTCHES|Safety couplings for pneumatic shift||
+|16|ELASTIC AND RIGID COUPLINGS|foe transfer of power||
+|17|SPACER COUPLINGS|||
+|18|STOP RINGS|||
+|19|VARIABLE SPEED PULLEYS AND MOTOR SLIDE BASES|||
